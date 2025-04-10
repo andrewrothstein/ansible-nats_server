@@ -12,3 +12,5 @@
 - name: Installing andrewrothstein.nats
   ansible.builtin.include_role:
     name: andrewrothstein.nats
+  vars:
+    nats_archive_type: tar.gz
