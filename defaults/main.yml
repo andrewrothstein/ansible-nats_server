@@ -1,7 +1,7 @@
 ---
 # defaults file for nats_server
 nats_app: nats-server
-nats_ver: v2.15.3
+nats_ver: v2.15.4
 nats_checksums:
   # https://github.com/nats-io/nats-server/releases/download/v2.11.1/SHA256SUMS
   v2.11.1:
@@ -923,3 +923,23 @@ nats_checksums:
     windows-386: sha256:9d69ee7fe6f32e7b48faf6a55051fd8ad149bfa074df3d053469213c5cf79d94
     # https://github.com/nats-io/nats-server/releases/download/v2.15.3/nats-server-v2.15.3-windows-amd64.zip
     windows-amd64: sha256:b202c46689a56b17e88939b6c53a25294021b000b9c7225209bcb1bbda347bad
+  # https://github.com/nats-io/nats-server/releases/download/v2.15.4/SHA256SUMS
+  v2.15.4:
+    # https://github.com/nats-io/nats-server/releases/download/v2.15.4/nats-server-v2.15.4-darwin-amd64.tar.gz
+    darwin-amd64: sha256:1242c2f024a838cc4fe3f36150cf02322df8142e718e5e6b801941d0285fd6c4
+    # https://github.com/nats-io/nats-server/releases/download/v2.15.4/nats-server-v2.15.4-darwin-arm64.tar.gz
+    darwin-arm64: sha256:d66e8400b8451259f3908b7098e3df59942de32266503c71ae04132b381de783
+    # https://github.com/nats-io/nats-server/releases/download/v2.15.4/nats-server-v2.15.4-linux-386.tar.gz
+    linux-386: sha256:c087aef973aa7a694801dc6e40eac52e287e2d9ed91c03fe8e3a698ec85fc0c8
+    # https://github.com/nats-io/nats-server/releases/download/v2.15.4/nats-server-v2.15.4-linux-amd64.tar.gz
+    linux-amd64: sha256:f18e89a0646174fef4eae3ba9f6e8bec96f277657f089f1c2e6b51d3f37b9d85
+    # https://github.com/nats-io/nats-server/releases/download/v2.15.4/nats-server-v2.15.4-linux-arm6.tar.gz
+    linux-arm6: sha256:c3b8d24c07c9d359dc7abd457a373d5293f6e538fb3c09f52010304f98e995d0
+    # https://github.com/nats-io/nats-server/releases/download/v2.15.4/nats-server-v2.15.4-linux-arm64.tar.gz
+    linux-arm64: sha256:8ce448e40add804c5ed7be3fffe6d0e821d62afe4206c3241dad5c1266434d93
+    # https://github.com/nats-io/nats-server/releases/download/v2.15.4/nats-server-v2.15.4-linux-arm7.tar.gz
+    linux-arm7: sha256:7994e06dd65e9afc2b98fcd716585873c06eff5e019c0934edd9e393ec455110
+    # https://github.com/nats-io/nats-server/releases/download/v2.15.4/nats-server-v2.15.4-windows-386.zip
+    windows-386: sha256:020271a2981ef046c877e971f0a4a369797ea782514a9d9de9c724f1c7b30168
+    # https://github.com/nats-io/nats-server/releases/download/v2.15.4/nats-server-v2.15.4-windows-amd64.zip
+    windows-amd64: sha256:77775b4a249eaceb3c582c3332cd8861ad0588fbdfaef07107cacb8ab601530e
