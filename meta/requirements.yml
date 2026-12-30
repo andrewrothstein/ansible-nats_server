@@ -1,3 +1,7 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# v2.2.1
 - name: andrewrothstein.nats
-  version: v2.2.0
+  src: https://github.com/andrewrothstein/ansible-nats.git
+  scm: git
+  version: b9195250ef58925ed9b094c4901faa3e636b106c
